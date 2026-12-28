@@ -1,3 +1,19 @@
+# DCIT201 Assignment 2 – PHP
+
+**Full Name:** Theophilus Yalley
+
+**Student ID:** 22451820
+
+**GitHub Repository:** https://github.com/johnsmith123-code/dcit201-assignment2-php-22451820
+
+## Questions
+
+- Question 1: Encapsulation
+- Question 2: Inheritance
+- Question 3: Polymorphism
+- Question 4: Abstraction
+
+
 **Difference between private and readonly**
 
 Private controls access to a property. A private property can only be accessed directly inside the class where it is declared. Readonly allows a property to be accessed but prevents it from being modified after initialization.
